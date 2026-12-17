@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Hazel's Coconut Bread — soft, fluffy, aromatic and deliciously coconutty.">
+  <title>Hazel's Coconut Bread — Hazel's Treats</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="shop">
+  <div id="site-header"></div>
+  <main>
+    <section class="product-detail section-shell section" id="product-detail-view">
+      <div class="product-gallery">
+        <div class="product-badge" id="product-badge">Freshly baked</div>
+        <img id="detail-image" src="assets/images/client-products/hazels-coconut-bread-buns-01.png" alt="Hazel's Coconut Bread, freshly baked with coconut flakes">
+        <div class="thumbnail-row" id="product-thumbnails" hidden></div>
+      </div>
+      <div class="product-info">
+        <nav class="breadcrumbs"><a href="index.html">Home</a> / <a href="shop.html" id="product-breadcrumb-category">Special Breads</a> / <span id="product-breadcrumb-name">Hazel's Coconut Bread</span></nav>
+        <span class="eyebrow" id="product-category">Special breads</span>
+        <h1 id="product-title">Hazel's<br><em>Coconut Bread</em></h1>
+        <div class="detail-price" id="product-price">₦2,500</div>
+        <p class="lead" id="product-short-description"><strong>Soft. Fluffy. Aromatic. Deliciously Coconutty.</strong> A premium, freshly baked loaf infused with the rich, natural flavour of coconut.</p>
+        <div class="option" id="product-option" hidden></div>
+        <div class="cart-action">
+          <div class="quantity" aria-label="Quantity"><button type="button" aria-label="Decrease quantity">−</button><span>1</span><button type="button" aria-label="Increase quantity">+</button></div>
+          <button class="button button-primary primary-purchase">Add to cart <span>↗</span></button>
+        </div>
+        <a class="whatsapp-order" id="product-whatsapp" href="https://wa.me/2348037763989">Prefer to order directly? Order on WhatsApp →</a>
+        <div class="product-assurances" id="product-highlights">
+          <div><span>✦</span><p><strong>Freshly baked</strong><br>Made with quality ingredients</p></div>
+          <div><span>♡</span><p><strong>Family favourite</strong><br>Soft, fluffy and aromatic</p></div>
+        </div>
+        <div id="product-details"></div>
+      </div>
+    </section>
+    <section class="section section-shell related">
+      <div class="section-heading centered"><span class="eyebrow">You may also love</span><h2>More from Hazel's kitchen.</h2></div>
+      <div class="product-grid" id="related-products"></div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="assets/app.js"></script>
+</body>
+</html>

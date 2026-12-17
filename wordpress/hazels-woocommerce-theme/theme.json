@@ -1,0 +1,50 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "760px",
+      "wideSize": "1200px"
+    },
+    "color": {
+      "custom": false,
+      "palette": [
+        { "slug": "primary", "name": "Hazel Red", "color": "#d92525" },
+        { "slug": "primary-dark", "name": "Deep Red", "color": "#9f171b" },
+        { "slug": "secondary", "name": "Warm Orange", "color": "#f47b20" },
+        { "slug": "accent", "name": "Golden Accent", "color": "#ffb238" },
+        { "slug": "ink", "name": "Deep Ink", "color": "#171313" },
+        { "slug": "cream", "name": "Cream", "color": "#fff8ef" },
+        { "slug": "paper", "name": "Paper", "color": "#fffdf9" },
+        { "slug": "white", "name": "White", "color": "#ffffff" }
+      ]
+    },
+    "spacing": {
+      "units": ["px", "rem", "%", "vw"],
+      "spacingSizes": [
+        { "slug": "20", "name": "Small", "size": "16px" },
+        { "slug": "30", "name": "Medium", "size": "24px" },
+        { "slug": "40", "name": "Large", "size": "48px" },
+        { "slug": "50", "name": "Section", "size": "96px" }
+      ]
+    },
+    "typography": {
+      "fluid": true,
+      "fontFamilies": [
+        { "slug": "display", "name": "Playfair Display", "fontFamily": "'Playfair Display', Georgia, serif" },
+        { "slug": "body", "name": "DM Sans", "fontFamily": "'DM Sans', Arial, sans-serif" }
+      ]
+    }
+  },
+  "styles": {
+    "color": { "background": "#fffdf9", "text": "#171313" },
+    "spacing": { "blockGap": "24px" },
+    "typography": { "fontFamily": "'DM Sans', Arial, sans-serif", "fontSize": "16px", "lineHeight": "1.65" },
+    "elements": {
+      "heading": { "typography": { "fontFamily": "'Playfair Display', Georgia, serif", "lineHeight": "0.97" } },
+      "button": { "border": { "radius": "999px" }, "color": { "background": "#d92525", "text": "#ffffff" } },
+      "link": { "color": { "text": "#171313" } }
+    }
+  }
+}
